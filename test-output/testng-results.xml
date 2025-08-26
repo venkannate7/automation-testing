@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-26T12:40:49 IST" name="Default suite" finished-at="2025-08-26T12:41:34 IST" duration-ms="45542">
+    <groups>
+    </groups>
+    <test started-at="2025-08-26T12:40:49 IST" name="Default test" finished-at="2025-08-26T12:41:34 IST" duration-ms="45542">
+      <class name="testcase.MyFirstTestCase">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcase.MyFirstTestCase@765d7657]" started-at="2025-08-26T12:40:50 IST" name="setup" finished-at="2025-08-26T12:40:57 IST" duration-ms="7141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginTest(java.lang.String,java.lang.String)[pri:0, instance:testcase.MyFirstTestCase@765d7657]" started-at="2025-08-26T12:40:57 IST" name="LoginTest" data-provider="BVtestdata" finished-at="2025-08-26T12:41:11 IST" duration-ms="13790" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[userone]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.MyFirstTestCase@765d7657]" started-at="2025-08-26T12:41:11 IST" name="tearDown" finished-at="2025-08-26T12:41:13 IST" duration-ms="1370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcase.MyFirstTestCase@765d7657]" started-at="2025-08-26T12:41:13 IST" name="setup" finished-at="2025-08-26T12:41:19 IST" duration-ms="6501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginTest(java.lang.String,java.lang.String)[pri:0, instance:testcase.MyFirstTestCase@765d7657]" started-at="2025-08-26T12:41:19 IST" name="LoginTest" data-provider="BVtestdata" finished-at="2025-08-26T12:41:33 IST" duration-ms="13958" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[usertwo]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[7654]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.MyFirstTestCase@765d7657]" started-at="2025-08-26T12:41:33 IST" name="tearDown" finished-at="2025-08-26T12:41:34 IST" duration-ms="1302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcase.MyFirstTestCase -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
